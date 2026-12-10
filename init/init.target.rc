@@ -77,8 +77,12 @@ on boot
     start rmt_storage
     start rfs_access
 
+    chown system system /sys/class/power_supply/battery/input_suspend
+    chmod 0660 /sys/class/power_supply/battery/input_suspend
+
     # Set thermal mode to evaluation
     chown system system /sys/class/thermal/thermal_message/sconfig
+    chmod 0660 /sys/class/thermal/thermal_message/sconfig
     write /sys/class/thermal/thermal_message/sconfig 10
 
     # Set fingerprint related permissions

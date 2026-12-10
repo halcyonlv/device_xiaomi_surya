@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: Halcyon Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Battery: Charging Limiter -->
+    <bool name="config_support_charging_limiter">true</bool>
+    <string name="config_charging_limit_node" translatable="false">/sys/class/power_supply/battery/input_suspend</string>
+    <string name="config_charging_limit_suspend_value" translatable="false">1</string>
+    <string name="config_charging_limit_resume_value" translatable="false">0</string>
+
+    <!-- Battery: Thermal Profiles (mi_thermald / thermal_message) -->
+    <bool name="config_support_thermal">true</bool>
+    <bool name="config_support_thermal_tile">true</bool>
+    <string name="config_thermal_sconfig_node" translatable="false">/sys/class/thermal/thermal_message/sconfig</string>
+
+    <!-- Display: Ambient Display / Doze Gestures -->
+    <bool name="config_support_doze">true</bool>
+    <bool name="config_doze_has_aod_sensor">false</bool>
+    <bool name="config_doze_has_pickup_sensor">true</bool>
+    <bool name="config_doze_has_tilt_sensor">true</bool>
+    <bool name="config_doze_has_proximity_sensor">true</bool>
+
+    <!-- Sound: Clear Speaker -->
+    <bool name="config_support_clear_speaker">true</bool>
+
+    <!-- Disabled on vayu / sm8150-common -->
+    <bool name="config_support_popup_camera">false</bool>
+    <bool name="config_support_dirac">false</bool>
+    <bool name="config_support_hbm">false</bool>
+    <bool name="config_support_color_service">false</bool>
+    <bool name="config_support_touch_sampling">false</bool>
+    <bool name="config_support_light">false</bool>
+</resources>
